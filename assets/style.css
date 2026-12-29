@@ -1,0 +1,182 @@
+
+/* Général */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Container */
+.container {
+    width: 100%;
+    max-width: 650px;
+    margin: auto;
+}
+
+/* Card */
+.card {
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Titles */
+h1 {
+    color: #243b53;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+h2 {
+    color: #243b53;
+    margin: 25px 0 15px;
+    font-size: 20px;
+}
+
+/* Form */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus,
+select:focus {
+    border-color: #2563eb;
+}
+
+/* Buttons */
+button,
+.link-button,
+.danger-button {
+    display: inline-block;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 7px;
+    text-decoration: none;
+    text-align: center;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button,
+.link-button {
+    background: #2563eb;
+    color: white;
+}
+
+button:hover,
+.link-button:hover {
+    background: #1d4ed8;
+}
+
+/* Danger */
+.danger-button {
+    background: #dc2626;
+    color: white;
+}
+
+.danger-button:hover {
+    background: #b91c1c;
+}
+
+/* Messages */
+.success {
+    background: #dcfce7;
+    color: #166534;
+    padding: 12px;
+    border-radius: 7px;
+    margin-bottom: 15px;
+}
+
+.error {
+    background: #fee2e2;
+    color: #991b1b;
+    padding: 12px;
+    border-radius: 7px;
+    margin-bottom: 15px;
+}
+
+/* Profile */
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.top h1 {
+    margin-bottom: 0;
+}
+
+.top .link-button {
+    margin-top: 0;
+}
+
+/* History */
+ul {
+    padding-left: 25px;
+    margin: 15px 0;
+}
+
+li {
+    margin-bottom: 10px;
+    color: #555;
+}
+
+/* Paragraphs */
+p {
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+/* Links */
+a {
+    color: #2563eb;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .card {
+        padding: 22px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    .top {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
